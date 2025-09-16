@@ -1,0 +1,19 @@
+.anim {
+  position: absolute;
+  display: flex;
+  will-change: transform;
+  animation: marquee 15s linear infinite;
+}
+
+.anim:hover {
+  animation-play-state: paused; /* Pause scrolling on hover */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
